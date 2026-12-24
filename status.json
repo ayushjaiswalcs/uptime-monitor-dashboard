@@ -4,8 +4,8 @@
     "url": "https://google.com",
     "status": "UP",
     "http_code": 200,
-    "response_ms": 86.4,
-    "last_checked": "2026-12-24T19:58:02.720031+00:00",
+    "response_ms": 98.8,
+    "last_checked": "2026-12-24T23:53:24.535996+00:00",
     "since": "2026-06-29T10:19:52.235131+00:00"
   },
   {
@@ -14,7 +14,7 @@
     "status": "DOWN",
     "http_code": null,
     "response_ms": null,
-    "last_checked": "2026-12-24T19:58:02.720031+00:00",
+    "last_checked": "2026-12-24T23:53:24.535996+00:00",
     "since": "2026-06-29T10:20:04.351608+00:00"
   }
 ]
